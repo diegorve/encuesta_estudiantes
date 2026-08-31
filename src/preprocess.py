@@ -10,4 +10,3 @@ def recode_pl_variables(df):
         )
 
     return df
-

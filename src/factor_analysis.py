@@ -9,7 +9,7 @@ def run_efa(df_scale: pd.DataFrame, n_factors: int = None):
     Ejecuta AFE sobre una escala.
     Si n_factors es None, se puede decidir por eigenvalues > 1.
     """
-    df = df_scale.dropna()
+    df = df_scale
 
     # KMO y Bartlett
     kmo_all, kmo_model = calculate_kmo(df)

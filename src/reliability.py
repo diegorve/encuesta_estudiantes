@@ -9,7 +9,7 @@ def cronbach_alpha(df_scale: pd.DataFrame) -> float:
     """
     Calcula Cronbach's alpha para un conjunto de ítems (columnas Likert).
     """
-    df = df_scale.dropna()
+    df = df_scale
     k = df.shape[1]
     variances_items = df.var(axis=0, ddof=1)
     total_score = df.sum(axis=1)
@@ -23,7 +23,7 @@ def item_total_correlation(df_scale: pd.DataFrame) -> pd.DataFrame:
     """
     Calcula correlación de cada ítem con el total de la escala.
     """
-    df = df_scale.dropna()
+    df = df_scale
     total_score = df.sum(axis=1)
     correlations = {}
 
