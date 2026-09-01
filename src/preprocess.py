@@ -6,7 +6,7 @@ def recode_pl_variables(df):
             df[col]
             .astype(str)
             .str.extract(r"(\d)")   # captura el PRIMER dígito
-            .astype("Int64")        # entero con soporte para NA
+            .astype(float)        # flotante
         )
 
     return df
