@@ -1,3 +1,5 @@
+import pandas as pd
+
 def recode_pl_variables(df):
     pl_cols = [col for col in df.columns if col.startswith("pl_")]
 
