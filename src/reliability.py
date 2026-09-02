@@ -1,8 +1,5 @@
-# src/reliability.py
-
 import numpy as np
 import pandas as pd
-
 
 # Calcular alpha de crombach
 def cronbach_alpha(df_scale: pd.DataFrame) -> float:

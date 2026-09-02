@@ -6,7 +6,7 @@ import pandas as pd
 from src.load_data import load_survey_data
 from src.reliability import cronbach_alpha, item_total_correlation
 from src.factor_analysis import run_efa
-from src.preprocess import recode_pl_variables   # si ya creaste este módulo
+from src.preprocess import recode_pl_variables
 
 DATA_PATH = "data/encuesta_satisfaccion_2025.xlsx"
 REPORT_RELIABILITY = "reports/confiabilidad_pl.xlsx"
