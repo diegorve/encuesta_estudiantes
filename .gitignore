@@ -1,3 +1,5 @@
-.vscode/
+.vscode
 data/
 reports/
+temp.ipynb
+__pycache__/
